@@ -333,7 +333,7 @@ read_helio_planet_elements(params)
     argperi = params[planet*7+7];
     MeanAnom = params[planet*7+8];
     mm[planet] = 2*PI/period;
-    a = pow(mm[planet]*mm[planet]/kc[planet],-1.0/3.0);
+    a = pow(mm[planet]*mm[planet]/kc_helio[planet],-1.0/3.0);
     incl *= PI/180.0;
     longnode *= PI/180.0;
     argperi *= PI/180.0;
