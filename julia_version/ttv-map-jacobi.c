@@ -143,7 +143,7 @@ double kepler_transit_locator(double gm, double dt,  PhaseState *s0, PhaseState 
     dgdotdz = -sx/fp+2.0*sx2*sx2/fp/fp*fp2;
     dfdz = -aOverR*sx;
     dgdz= 1.0/n*(sx*esinE0-(ecosE0-1.0)*cx);
-    dfdotdz= -n*aOverR/fp*(cx+sx/fp*fp2);
+    dfdotdz= -n*aOverR/fp*(cx-sx/fp*fp2);
 
     dotproduct = f*fdot*(rsquared)+g*gdot*(vsquared)+(f*gdot+g*fdot)*(xdotv);
 
